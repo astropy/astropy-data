@@ -1652,5 +1652,54 @@
             "NANSHAN",
             "NSRT"
         ]
+    },
+    "lulin": {
+        "source": "National Central University: https://www.lulin.ncu.edu.tw/about/visit (published decimal coordinates and elevation)",
+        "elevation": 2862,
+        "name": "Lulin Observatory",
+        "longitude_unit": "degree",
+        "latitude_unit": "degree",
+        "latitude": 23.469447,
+        "elevation_unit": "meter",
+        "longitude": 120.872624,
+        "timezone": "Asia/Taipei",
+        "aliases": [
+            "Lulin Observatory",
+            "D35",
+            "鹿林天文台"
+        ]
+    },
+    "kiso": {
+        "source": "The University of Tokyo: https://tomoe.mtk.ioa.s.u-tokyo.ac.jp/spec.html (Kiso Schmidt telescope; WGS84 coordinates)",
+        "elevation": 1132,
+        "name": "Kiso Observatory",
+        "longitude_unit": "degree",
+        "latitude_unit": "degree",
+        "latitude": 35.797222,
+        "elevation_unit": "meter",
+        "longitude": 137.625417,
+        "timezone": "Asia/Tokyo",
+        "aliases": [
+            "Kiso Observatory",
+            "Kiso Schmidt Telescope",
+            "Tokyo-Kiso",
+            "木曽観測所"
+        ]
+    },
+    "nobeyama": {
+        "source": "National Astronomical Observatory of Japan: https://www.nro.nao.ac.jp/projects/45m/datasheets/ (45-m telescope)",
+        "elevation": 1350,
+        "name": "Nobeyama Radio Observatory",
+        "longitude_unit": "degree",
+        "latitude_unit": "degree",
+        "latitude": 35.944694,
+        "elevation_unit": "meter",
+        "longitude": 138.472556,
+        "timezone": "Asia/Tokyo",
+        "aliases": [
+            "Nobeyama Radio Observatory",
+            "Nobeyama 45-m Telescope",
+            "野辺山宇宙電波観測所"
+        ]
     }
 }
