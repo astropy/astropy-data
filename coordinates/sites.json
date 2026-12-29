@@ -96,7 +96,7 @@
         "latitude": 31.95,
         "elevation_unit": "meter",
         "longitude": 248.38333333333333,
-        "timezone": "US/Mountain",
+        "timezone": "US/Arizona",
         "aliases": [
             "Michigan-Dartmouth-MIT Observatory"
         ]
@@ -182,7 +182,7 @@
         "latitude": 32.416666666666664,
         "elevation_unit": "meter",
         "longitude": 249.26833333333335,
-        "timezone": "US/Mountain",
+        "timezone": "US/Arizona",
         "aliases": [
             "Catalina Observatory"
         ]
@@ -303,7 +303,7 @@
         "latitude": 31.688333333333333,
         "elevation_unit": "meter",
         "longitude": 249.11499999999998,
-        "timezone": "US/Mountain",
+        "timezone": "US/Arizona",
         "aliases": [
             "Multiple Mirror Telescope"
         ]
@@ -403,7 +403,7 @@
         "latitude": 31.680944444444446,
         "elevation_unit": "meter",
         "longitude": 249.1225,
-        "timezone": "US/Mountain",
+        "timezone": "US/Arizona",
         "aliases": [
             "Whipple",
             "Whipple Observatory"
@@ -615,7 +615,7 @@
         "latitude": 32.7016,
         "elevation_unit": "meter",
         "longitude": 250.1281,
-        "timezone": "US/Mountain",
+        "timezone": "US/Arizona",
         "aliases": [
              "Large Binocular Telescope",
              "Mount Graham International Observatory",
@@ -719,7 +719,7 @@
         "latitude": 34.744305,
         "elevation_unit": "meter",
         "longitude": 248.577485,
-        "timezone": "US/Mountain",
+        "timezone": "US/Arizona",
         "aliases": [
              "DCT",
              "Discovery Channel Telescope",
@@ -1430,7 +1430,7 @@
         "latitude": 35.202875,
         "elevation_unit": "meter",
         "longitude": -111.664781,
-        "timezone": "US/Mountain",
+        "timezone": "US/Arizona",
         "aliases": [
             "Mars Hill",
             "lo-mh",
